@@ -1,0 +1,4 @@
+epoch_num: 2
+wd: 0.01
+initial_lr: 5e-06
+Test Acc=0.7543, Test F1_score=0.6953
